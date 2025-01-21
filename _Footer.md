@@ -1,0 +1,1 @@
+[Week One](https://github.com/Foren-Ken/tech-journal/wiki/Week-1)
