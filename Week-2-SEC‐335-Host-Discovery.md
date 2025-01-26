@@ -22,8 +22,8 @@ Another observation made during this lab was that nmap was able to flag more hos
 The most difficult thing I faced in this lab was obtaining only the ip address from the nmap scan. This resulted me in learning how the "cut" command and "grep" work in Linux. 
 
 Another issued I faced in the lab was how variables are handled in bash since I am a Python user. Making the variable is simple since its:<br>
-`variablename = value`<br>
+bash `variablename = value`<br>
 
 When invoking it, it must used like:<br>
-`echo $variablename` 
+bash `echo $variablename` 
 
