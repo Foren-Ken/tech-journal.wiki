@@ -26,4 +26,4 @@ Another issued I faced in the lab was how variables are handled in bash since I 
 
 When invoking it, it must used like:<br>
 `echo $variablename` 
-***
+
