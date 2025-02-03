@@ -11,3 +11,7 @@ OPTIONS: (This is where it gets good)
 "-sV" Is the version detection flag. When placed in a nmap command, it will have the scan check the version of the services on the ports. 
 
 "-A" Makes the scan conduct Detection, Version Detection, Script Scanning, and traceroute scanning on each port.
+
+"-Pn" Skips host discovery. 
+
+"-open" only displays ports which are opened. 
