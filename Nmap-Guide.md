@@ -14,4 +14,8 @@ OPTIONS: (This is where it gets good)
 
 "-Pn" Skips host discovery. 
 
-"-open" only displays ports which are opened. 
+"-open" only displays ports which are opened.
+
+"--dns-server" can be used to specify a certain DNS server to reverse lookup with. 
+
+"-sL" Provides only the first line of the result of each IP address. This will be the "Result For..." line. 
