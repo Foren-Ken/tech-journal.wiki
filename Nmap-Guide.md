@@ -19,3 +19,7 @@ OPTIONS: (This is where it gets good)
 "--dns-server" can be used to specify a certain DNS server to reverse lookup with. 
 
 "-sL" Provides only the first line of the result of each IP address. This will be the "Result For..." line. 
+
+"-sT" Specifies that a TCP Connect Scan should be done. This ensures a full TCP connection is done. 
+
+"--top-ports X" selects the X most common ports to scan. 
