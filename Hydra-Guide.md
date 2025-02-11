@@ -1,3 +1,5 @@
+> Hydra is a tool for password cracking. It uses brute-force and dictionary attacks to guess login credentials. 
+
 basic syntax
 `hydra -l [account name] -P [password list] [target IP]`
 
