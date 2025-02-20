@@ -8,4 +8,4 @@ How to set Static IP in Linux for CentOS:
 6. Set the Gateway to the gateway's IP address
 7. Set the DNS Server in case there is a DNS
 8. Set Search Domains if there are domains.
-9. Nesure "Automatically connect" and "Available to all users" is selected for an easier time. 
+9. Ensure "Automatically connect" and "Available to all users" is selected for an easier time. 
