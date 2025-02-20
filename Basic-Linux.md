@@ -9,3 +9,6 @@ How to set Static IP in Linux for CentOS:
 7. Set the DNS Server in case there is a DNS
 8. Set Search Domains if there are domains.
 9. Ensure "Automatically connect" and "Available to all users" is selected for an easier time. 
+10 Select "OK"
+11 Select "Back"
+12 Select "Quit"
