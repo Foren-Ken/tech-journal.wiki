@@ -1,14 +1,14 @@
-How to create users:
-adduser [name]
-passwd [name]
+How to create users:<br>
+`adduser [name]`<br>
+`passwd [name]`<br>
 
-How to create and add people to groups
-groupadd [group name]
-usermod -aG [groupname] [name]
+How to create and add people to groups<br>
+`groupadd [group name]`<br>
+`usermod -aG [groupname] [name]`<br>
 
-How to change group of stuff:
-chgrp [group name] [file/directory]
+How to change group of stuff:<br>
+`chgrp [group name] [file/directory]`<br>
 
-How to change permissions:
-chmod g/u/o[permissions to - or +] [file or directory]
-chown [name] [file/directory]
+How to change permissions:<br>
+`chmod g/u/o[permissions to - or +] [file or directory]`<br>
+`chown [name] [file/directory]`<br>
