@@ -5,4 +5,4 @@ This can be obtained from accessing the file located at /etc/shadow. This can be
 The following method can be done to check if a line has a hash:<br>
 `sudo cat /etc/shadow | grep \\$`
 
-##Shadow Format
+## Shadow Format
