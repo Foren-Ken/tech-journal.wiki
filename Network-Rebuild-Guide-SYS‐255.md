@@ -9,7 +9,7 @@ Very basic, refer to this guide and just set the bare-minimum. After so, use the
 
 Windows AD DS + Workstation Setup: <br>
 Far more complicated than the firewall. This should be among the first things to work on since installation does not require internet access and it takes forever to finish.
-[Guide to DNS and AD](https://github.com/Foren-Ken/tech-journal/wiki/How-configure-a-Domain-Name-Service-and-Active-Directory-on-Windows-Sever-2019)
+[Guide to DNS and AD](https://github.com/Foren-Ken/tech-journal/wiki/How-configure-a-Domain-Name-Service-and-Active-Directory-on-Windows-Server-2019)
 [Guide to Policy and Groups](https://github.com/Foren-Ken/tech-journal/wiki/Group-Creating-and-Management)
 
 DHCP Setup: <br>
