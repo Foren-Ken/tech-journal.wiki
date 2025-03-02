@@ -3,6 +3,9 @@ https://ericzimmerman.github.io/#!index.md
 
 If the PS command to install EZ tools is used on a fresh VM. Make sure to use the command `Set-ExecutionPolicy Unrestricted` or similar ones to allow the tool to install the Powershell. 
 
+If a "Invoke-WebRequest" error occurs, use the following command<br>
+`[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12`
+
 ## RBCmd
 (The Recycling Bin Artifact Parser)
 
