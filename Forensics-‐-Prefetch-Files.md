@@ -2,7 +2,11 @@ Location:
 C:\Windows\Prefetch  
 
 Usage: 
-These prefetch files are created whenever an executable is used on the system.  
+These prefetch files are created whenever an executable is used on the system. Contains a multitude of information like:  
+1. File paths accessed within first 10 seconds of application run
+2. A count of application runs
+3. Last time the application was ran
+4. Information on the media, data storage container, which the volume accessed (Volume S/N and Creation Date)
 
 Tools:  
 [PECmd](https://github.com/Foren-Ken/tech-journal/wiki/Eric-Zimmerman-Tools)- Eric Zimmerman
