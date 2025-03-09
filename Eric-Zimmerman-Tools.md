@@ -25,3 +25,11 @@ This command uses the "LECmd.exe" to parse .LNK files. The common location of LN
 
 Examples:
 `LECmd.exe -f "C:\Users\User\AppData\Roaming\Microsoft\Windows\Recent\blast.exe.txt.lnk"` - Will provide the information within the blast.exe.txt.lnk file. 
+
+## PECmd
+(Prefetch Explorer)
+
+This command uses "PECmd.exe" to parse .pf files. The common location for pf files are `C:\Windows\Prefetch`.
+
+Examples
+`LECmd.exe -d "C:\Windows\Prefetch"` - Will analyze pf file within the directory "C:\Windows\Prefetch. 
