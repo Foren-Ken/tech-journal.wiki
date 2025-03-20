@@ -9,12 +9,12 @@ A very basic seeming server which stores and manages files for multiple users. I
 Use the command `powershell` to use a powershell terminal in the provided cmd.exe window.
 
 ### Change host name
-Using powershell, the following command will change host name (restart required). 
+Using powershell, the following command will change host name (restart required).  
 `Rename-Computer -NewName [New Host Name]`
 
 ## Change IP Config
-Using powershell, the following commands can check and set up IP config. 
-`Get-NetIPConfiguration` to check the current configuration
+Using powershell, the following commands can check and set up IP config.  
+`Get-NetIPConfiguration` to check the current configuration  
 `New-NetIPAddress -InterfaceIndex [Check Config To See Index] -IPAddress [Static IP Address] -PrefixLength [CIDR without the /] -DefaultGateway [Default Gateway IP]`
 
 
