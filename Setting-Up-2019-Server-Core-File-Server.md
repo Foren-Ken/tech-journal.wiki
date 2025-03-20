@@ -14,7 +14,7 @@ Using powershell, the following command will change host name (restart required)
 
 ## Change IP Config
 Using powershell, the following commands can check and set up IP config.  
-`Get-NetIPConfiguration` to check the current configuration  
+`Get-NetIPConfiguration`  
 `New-NetIPAddress -InterfaceIndex [Check Config To See Index] -IPAddress [Static IP Address] -PrefixLength [CIDR without the /] -DefaultGateway [Default Gateway IP]`
 
 
