@@ -46,7 +46,6 @@ To check, head to "File and Storage Service" and "Servers" in the Server Manager
 Log into one of the accounts which has permission to remotely access the file share. Check if it can be accessed from those with permission and not by those without. 
 
 ## Setting network drive as mapped drive. 
-This will require scripting. Its not too difficult.
 1. Head to Group Policy Management and create a new group policy object.
 2. Right click the new group policy object and press "edit..."
 3. Head to User Config > Preferences > Windows Settings > Drive Maps. 
