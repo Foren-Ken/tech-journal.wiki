@@ -44,3 +44,14 @@ To check, head to "File and Storage Service" and "Servers" in the Server Manager
 
 ## Checking
 Log into one of the accounts which has permission to remotely access the file share. Check if it can be accessed from those with permission and not by those without. 
+
+## Setting network drive as mapped drive. 
+This will require scripting. Its not too difficult.
+1. Head to Group Policy Management and create a new group policy object.
+2. Right click the new group policy object and press "edit..."
+3. Head to User Config > Preferences > Windows Settings > Drive Maps. 
+4. Right click and select "Mapped Drives".
+5. Change action to "Create" and set the location to the UNC path (network share path). 
+6. Select "Reconnect" (To ensure the drive is automatically remapped each time) and change the drive letter to desired drive letter.
+7. Modify other settings as desired. 
+8. Add the specified group and computers to receive the policy in "Security Filtering". Remove unnecessary groups. DO NOT FORGET TO ADD THE COMPUTERS!!!!
