@@ -1,1 +1,0 @@
-This page lists out work related items. Naturally, this will not contain any materials prohibited by my NDA
