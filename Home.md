@@ -10,7 +10,7 @@ _Naturally, this contains no information held by my NDA_
 System Admin & Networking Service 1 [SYS-255](https://github.com/Foren-Ken/tech-journal/wiki/SYS%E2%80%90255)  
 * [Setting Up 2019 Server Core File Server](https://github.com/Foren-Ken/tech-journal/wiki/Setting-Up-2019-Server-Core-File-Server)
 * [Configuring DNS and AD on Windows Server 2019](https://github.com/Foren-Ken/tech-journal/wiki/How-configure-a-Domain-Name-Service-and-Active-Directory-on-Windows-Server-2019)
-* [Midterm Network Rebuild Guide](https://github.com/Foren-Ken/tech-journal/wiki/Network-Rebuild-Guide-SYS%E2%80%90255)
+* [Midterm Network Rebuild Guide](https://github.com/Foren-Ken/tech-journal/wiki/Network-Rebuild-Guide-SYS%E2%80%90255)  
 
 
 Ethical Hacking & Penetration Testing [SEC-335](https://github.com/Foren-Ken/tech-journal/wiki/SEC%E2%80%90335)  
