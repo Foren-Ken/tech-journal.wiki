@@ -6,7 +6,6 @@ This will contain information on the how-to guides for multiple topics I have le
 _Naturally, this contains no information held by my NDA_
 
 
-
 ## 2025 Spring:  
 System Admin & Networking Service 1 [SYS-255](https://github.com/Foren-Ken/tech-journal/wiki/SYS%E2%80%90255)  
 * [Setting Up 2019 Server Core File Server](https://github.com/Foren-Ken/tech-journal/wiki/Setting-Up-2019-Server-Core-File-Server)
@@ -15,6 +14,11 @@ System Admin & Networking Service 1 [SYS-255](https://github.com/Foren-Ken/tech-
 
 
 Ethical Hacking & Penetration Testing [SEC-335](https://github.com/Foren-Ken/tech-journal/wiki/SEC%E2%80%90335)  
+* [Password Cracking](https://github.com/Foren-Ken/tech-journal/wiki/Password-Cracking)
+* [Reverse Shells](https://github.com/Foren-Ken/tech-journal/wiki/Class-Activity-8.2-Reverse-Shells)
+* [Host Discovery](https://github.com/Foren-Ken/tech-journal/wiki/Week-2-SEC%E2%80%90335-Host-Discovery)
+
+
 Operating System Forensics 1 [FOR-230](https://github.com/Foren-Ken/tech-journal/wiki/FOR%E2%80%90230)  
 
 
