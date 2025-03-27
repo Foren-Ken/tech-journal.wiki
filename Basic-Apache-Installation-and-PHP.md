@@ -6,11 +6,14 @@ Requirements for a CentOS webserver:
 
 ## Setting up the webserver:  
 Using firewall-cmd add port 80 for http traffic:  
-`firewall-cmd --permenant --add-port=80/tcp`
+`firewall-cmd --permenant --add-port=80/tcp`  
 `firewall-cmd --reload`  
 
+To check the firwewall configuration:  
+`firewall-cmd --list-all`
+
 To start and enable the service, the following command can be used:  
-`systemctl start httpd`
+`systemctl start httpd`  
 `systemctl enable httpd`  
 
 **The root of the webserver is located at:**
