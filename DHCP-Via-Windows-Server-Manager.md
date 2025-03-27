@@ -40,3 +40,5 @@ This item should work automatically. To confirm, get a workstation and release t
 Now request a new lease.  
 `ipconfig /renew`
 
+To confirm the DNS, DHCP, and domain name settings are all applied correctly. Use the following command:
+`ipconfig /all`
