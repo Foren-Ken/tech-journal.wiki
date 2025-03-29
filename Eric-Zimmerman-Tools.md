@@ -40,7 +40,7 @@ Unlike the previous, this provides a nice GUI to use.
 To load jumplists, go to File > Load Jump Lists
 ![image](https://github.com/user-attachments/assets/340fd7ab-075c-4b25-afa9-ff3d9a2c0603)
 
-From here, head to either these two directories:
+From here, head to either these two directories:  
 `C:\Users\<username>\AppData\Roaming\Microsoft\Windows\Recent\CustomDestinations` - JumpLists curated by the program  
 `C:\Users\<username>\AppData\Roaming\Microsoft\Windows\Recent\AutomaticDestinations` - JumpLists curated by Windows  
 
