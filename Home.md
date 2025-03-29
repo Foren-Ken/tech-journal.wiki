@@ -19,7 +19,7 @@ Ethical Hacking & Penetration Testing [SEC-335](https://github.com/Foren-Ken/tec
 * [Host Discovery](https://github.com/Foren-Ken/tech-journal/wiki/Week-2-SEC%E2%80%90335-Host-Discovery)
 > [More Items Here](https://github.com/Foren-Ken/tech-journal/wiki/SEC%E2%80%90335)
 
-Operating System Forensics 1 [FOR-230](https://github.com/Foren-Ken/tech-journal/wiki/FOR%E2%80%90230)  
+Operating System Forensics I [FOR-230](https://github.com/Foren-Ken/tech-journal/wiki/FOR%E2%80%90230)  
 
 [More Items Here](https://github.com/Foren-Ken/tech-journal/wiki/FOR%E2%80%90230)
 
