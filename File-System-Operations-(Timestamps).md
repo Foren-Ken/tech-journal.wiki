@@ -12,9 +12,9 @@ MAC Timestamps can provide investigators the ability to create a timeline and se
 
 ## $STANDARD_INFORMATION
 This information is the source of the MAC timestamp information shown in properties. This will mirror the output of the commands:  
-`dir /TW [directory]` - Modified Timestamps
-`dir /TA [directory]` - Accessed Timestamps
-`dir /TC [directory]` - Created Timestamps
+`dir /TW [directory]` - Modified Timestamps  
+`dir /TA [directory]` - Accessed Timestamps  
+`dir /TC [directory]` - Created Timestamps  
 
 ## $FILENAME
 Unlike $Standard_Information which stories MAC information when copied over from other drives, $FILENAME acts as if the file is completely new when entering the system. This makes it so it acts as if it were created on the system, resting the MAC timestamps. The reset also happens when the file is moved around within the volume. 
