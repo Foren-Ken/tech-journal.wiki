@@ -15,8 +15,9 @@ This tool works simply with the following syntax:
 The
 
 ## RBCmd
-(The Recycling Bin Artifact Parser)
-[Other Eric Zimmerman Tools](https://github.com/Foren-Ken/tech-journal/wiki/Eric-Zimmerman-Tools)
+(The Recycling Bin Artifact Parser)  
+[Other Eric Zimmerman Tools](https://github.com/Foren-Ken/tech-journal/wiki/Eric-Zimmerman-Tools)  
+
 This command analyzes the "I" files in the recycling bin. These are the ones which contain the metadata of the file which it was separated from when the file was deleted (except by using the command `del` or pressing shift-delete). <br>
 The way this command is used is by typing:<br>
 `RBCmd -f C:\$Recycling.Bin\SID OF USER\$I...` where "..." is the "I" file being analyzed. This is used for singular analysis. This is due to the -f option.<br>
