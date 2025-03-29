@@ -33,3 +33,20 @@ This command uses "PECmd.exe" to parse .pf files. The common location for pf fil
 
 Examples
 `LECmd.exe -d "C:\Windows\Prefetch"` - Will analyze pf file within the directory "C:\Windows\Prefetch. 
+
+## JumpListExplorer
+Unlike the previous, this provides a nice GUI to use.  
+
+To load jumplists, go to File > Load Jump Lists
+![image](https://github.com/user-attachments/assets/340fd7ab-075c-4b25-afa9-ff3d9a2c0603)
+
+From here, head to either these two directories:
+`C:\Users\<username>\AppData\Roaming\Microsoft\Windows\Recent\CustomDestinations` - JumpLists curated by the program  
+`C:\Users\<username>\AppData\Roaming\Microsoft\Windows\Recent\AutomaticDestinations` - JumpLists curated by Windows  
+
+When loaded, the screen should be like this:
+![image](https://github.com/user-attachments/assets/5f299061-399d-4ffd-8b0d-f4cc1e080131)  
+_This Image shows a "CustomDestination" JumpList_  
+When clicking one of the LNK files within the left box I have outlined with red, new information will populate the box I had outlined in purple.  
+![image](https://github.com/user-attachments/assets/18e4af98-431e-47eb-867e-f983b4da6e34)
+
