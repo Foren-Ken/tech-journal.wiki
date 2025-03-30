@@ -20,7 +20,9 @@ Ethical Hacking & Penetration Testing [SEC-335](https://github.com/Foren-Ken/tec
 > [More Items Here](https://github.com/Foren-Ken/tech-journal/wiki/SEC%E2%80%90335)
 
 Operating System Forensics I [FOR-230](https://github.com/Foren-Ken/tech-journal/wiki/FOR%E2%80%90230)  
-
+* [Windows Registry Basics](https://github.com/Foren-Ken/tech-journal/wiki/Window-Registry-Basics)
+* [Thumbcache|[Thumbcache Files](https://github.com/Foren-Ken/tech-journal/wiki/Thumbcache-Files)
+* [JumpList Files](https://github.com/Foren-Ken/tech-journal/wiki/Jumplist-Files)
 [More Items Here](https://github.com/Foren-Ken/tech-journal/wiki/FOR%E2%80%90230)
 
 ## 2025 Fall:
