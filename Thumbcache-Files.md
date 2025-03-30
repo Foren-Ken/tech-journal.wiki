@@ -31,5 +31,7 @@ How to load Thumbache files
 
 How to load Windows.edb/db:  
 `Tools > Map File Paths > Load Windows Search Database > Place Windows database file into "Windows Search database file:" > Check the boxes depending on the situation (though "Retrieve Extended Information" is recommended) > Scan`  
+
+
 ![image](https://github.com/user-attachments/assets/99354e2d-5249-40a6-8f53-319bf56bfe97)
 
