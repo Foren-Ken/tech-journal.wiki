@@ -19,4 +19,27 @@ For the basics, the scope is limited to the following hives:
 
 Security Accounts Manager (SAM) Artifacts:
 |Artifacts|Uses|
-|
+|-|-|
+|SAM\Domains\Accounts\Users|This artifact provides multiple uses. The RID of the user, Last Login, Last Password Change, Account Comments, and Password hints can all be found through this artifact. 
+|SAM\Domains\Accounts\Users\Names\[Hexadecimal Representation of RID]| This artifact shows certain elements of the account. Here, the user's profile tile can be discovered, which will link to a file in the filesystem.
+
+SECURITY Artifacts:
+|Artifacts|Uses|
+|-|-|
+|SECURITY\Policy\PolAcDmN|This key contains the hostname of the machine, also known as the machine name.
+|SECURITY\Policy\PolAcDmS|This artifact contains the SID for the system. The SID gathering method is listed at the end of the document.
+|SECURITY\Policy\PolDnDDN|This artifact contains the domain name which the system is within.
+|SECURITY\Policy\PolPrDmS|This artifact contains the SID for the domain. The SID gathering method is listed at the end of the document.
+
+SID Gathering Method:  
+Take the following hexadecimal value found in either "PolAcDmS" or "PolPrDmS" and use the following method  
+XX-XX-XX-XX-XX-XX-XX-XX-XX-XX-XX-XX-XX-XX-XX-XX-XX-XX-XX-XX-XX-XX-XX-XX  
+
+Transform Into:  
+XX- (Read as is)  
+XX-XX-XX- (Ignore)  
+XX-XX-XX-XX- (Read right to left)  
+XX-XX-XX-XX- (Read left to right)  
+XX-XX-XX-XX- (Read right to left)  
+XX-XX-XX-XX- (Read right to left)  
+XX-XX-XX-XX (Read right to left)  
