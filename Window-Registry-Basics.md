@@ -4,6 +4,7 @@ This is the treasure trove. The Windows Registry contains configuration informat
 
 The Windows registry is made of keys, values, and hives. Hives are the combination of keys, sub keys, and values. Keys are like the folder of the registry, being able to contain keys within them. Values are stored variables within the registry, many of them storing configuration information for both software and the larger OS of Windows. 
 
+C:\Windows\System32\Config 
 |Hive|Usage|
 |-|-|
 |HKEY_USERS|This hive contains information about users that have logged into the Windows machine. Whenever a new user logs into the computer, a new profile hive within HKEY_USERS will be created. If a user's account has been made, but has not been logged into, there will be no profile in HKEY_USERS. 
