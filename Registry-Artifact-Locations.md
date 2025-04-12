@@ -14,6 +14,7 @@ SYSTEM
 |DeviceClasses|ControlSet001\Control\DeviceClasses|Contains information on volumes, storage devices, and serial numbers on those items. 
 |DomainProfile|ControlSet001\Services\SharedAccess\Parameters\FirewallPolicy\DomainProfile|Shows if the firewall is active for domain joined devices.
 |StandardProfile|ControlSet001\Services\SharedAccess\Parameters\FirewallPolicy\StandardProfile|Shows if the firewall is active for non-domain joined devices. 
+|Memory Management|ControlSet001\Control\Session Manager\Memory|Contains information about how the memory is managed on a device. "ClearPageFileAtShutdown" is located here and may provide forensic value by showing if PageFiles should be looked for (since it can confirm if its not cleared at shutdown). 
 
 SECURITY
 |Name|Location|Purpose|
