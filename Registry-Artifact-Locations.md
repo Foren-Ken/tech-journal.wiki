@@ -16,6 +16,7 @@ SYSTEM
 |StandardProfile|ControlSet001\Services\ SharedAccess\Parameters\FirewallPolicy\StandardProfile|Shows if the firewall is active for non-domain joined devices. 
 |Memory Management|ControlSet001\Control\Session Manager\Memory|Contains information about how the memory is managed on a device. "ClearPageFileAtShutdown" is located here and may provide forensic value by showing if PageFiles should be looked for (since it can confirm if its not cleared at shutdown). 
 |Windows|ControlSet001\Control\Windows|Contains a great deal of information related to Windows running and common running statistics. 
+
 SECURITY
 |Name|Location|Purpose|
 |-|-|-|
