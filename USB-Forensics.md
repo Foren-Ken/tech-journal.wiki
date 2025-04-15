@@ -16,10 +16,10 @@ USB Registry Related Keys:
 |SYSTEM\CurrentControlSet\Enum\USBSTOR\|Contains the ContainerID, S/N (Only if &0 is at the end), and "FriendlyName" or human readable name. 
 |SYSTEM\CurrentControlSet\Enum\USBSTOR\[type of usb]\[S/N of target USB]\Properties\{83da...}\*| Each file within this shows a value. <br> File "64" shows first install of driver, <br> "65" shows last installation of the newest driver, <br> "66" shows the last arrival, <br> "67" shows last removal.  
 Normal Artifacts:
-|SYSTEM\MountedDevices|Shows information for every volume mounted on the machine. This includes much of the information from USBSTOR|
+|SYSTEM\MountedDevices|Shows information for every volume mounted on the machine. This includes much of the information from USBSTOR. This can be used with MountPoints2 to confirm the user who plugged in the USB.|
 |Win 7: SOFTWARE\Microsoft\Windows Portable Devices\Device\Devices| Contains information of mounting letters and names.  
 |Win 8: SOFTWARE\Microsoft\Windows Portable Devices\Devices| Contains information of mounting letters and names
-|NTUSER.DAT: Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2|Shows Volume GUIDs. 
+|NTUSER.DAT: Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2|Shows Volume GUIDs. These can be used to confirm under which account the USB were connected from when paired with MountedDevices. 
 |SOFTWARE\Microsoft\Windows NT\CurrentVersion\EMDMgmt| Has information about volume levels and S/N. 
 
 
