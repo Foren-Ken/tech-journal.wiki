@@ -17,7 +17,7 @@ From the console, type in `use` then the URL of the exploit from `/usr/share/met
 If everything worked properly, the text should have turned red. If this is so, type `options` to see the variables for the exploit to rearrange. 
 ![image](https://github.com/user-attachments/assets/0e845955-f59b-470b-bc7c-2e74dede7d31)
 
-To change each option, the syntax `set [option name] [value]  
+To change each option, the syntax `set [option name] [value]`
 ![image](https://github.com/user-attachments/assets/aeb0e72f-f525-435b-8e6e-f6a12b999424)
 
 Once every desired option has been changed, the command `exploit` can be used. Notice the session number.   
