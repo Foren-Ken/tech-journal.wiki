@@ -51,3 +51,6 @@ Using this information, the following actions were taken:
 ![image](https://github.com/user-attachments/assets/47b74478-4513-44d7-8129-ae565cc5844c)
 
 6. From here, privilege escalation tools and techniques should be used. This example ends here because I was able to gain the foothold. 
+
+## Reflection
+While this is a very impressive tool, it takes away from the human ingenuity of discovering and struggling. For a professional, this tools should be used since they most likely understand what and why they are doing what they are, but beginners may use this at a crutch, making it so eventually they cannot even walk on their own without the tool guiding them through the exploit process. If an exploit isn't categorized on the tool, beginners may not even decide to look for it on the general internet. Though, it does serve as a very good start for any exploiting efforts due to the wide library of exploits. 
