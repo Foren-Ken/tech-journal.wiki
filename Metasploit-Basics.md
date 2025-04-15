@@ -28,3 +28,26 @@ The following commands can be used:
 |session [session number]|Selects a session to be active|
 |getuid|Gets the username of the session|
 |shell|Allows the creation of the shell to be used|
+
+## Metasploit Example:
+On the following system named "Nancurinir" I had discovered the following from active recon:
+1. The server uses phpMyAdmin with the username "gandalf" and the password "shallnotpass"
+2. phpMyAdmin is running on version 4.8.1   
+
+Using this information, the following actions were taken:
+
+1. Used the command `find /usr/share/metasploit-framework/modules | grep "phpmyadmin"` to find any exploits related to the phpMyAdmin instance.   
+![image](https://github.com/user-attachments/assets/5a316bf2-d293-4ea1-b5b6-3a25d5ff4afc)
+
+2. Looked up each exploit to see if it worked with my target. The `/usr/share/metasploit-framework/modules/exploits/multi/http/phpmyadmin_lfi_rce.rb` exploit was found to by the Rapid7 website here: https://www.rapid7.com/db/modules/exploit/multi/http/phpmyadmin_lfi_rce/
+
+3. Loaded `msfconsole` and loaded the `exploit/multi/http/phpmyadmin_lfi_rce` module.  
+![image](https://github.com/user-attachments/assets/37364364-28d5-4e01-b149-6e3ead751899)
+
+4. Set the following variables based off the username and password for phpmyadmin and the remote host address. The reason why phpMyAdmin credentials are required is due to the phpMyAdmin being a service hosted on the server, making to not possible to normally access the server's resources directly. This exploit allows me to bypass this restriction and have access to the server's resources as if I were a user.
+![image](https://github.com/user-attachments/assets/6eee6de0-e9fd-42d9-b6da-351848ebddb5)
+
+5. Used the `exploit` command to run the exploit. From here, used the "shell" command to access the remote shell created by the exploit.
+![image](https://github.com/user-attachments/assets/47b74478-4513-44d7-8129-ae565cc5844c)
+
+6. From here, privilege escalation tools and techniques should be used. This example ends here because I was able to gain the foothold. 
