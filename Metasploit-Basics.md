@@ -11,7 +11,7 @@ This command should aid in discovering some exploits cataloged in Metasploit.
 When an exploit is discovered, its time to start the metasploit console with the command `msfconsole`.  
 ![image](https://github.com/user-attachments/assets/34cda4d6-578d-4259-a957-1b12b119607e)  
 
-From the console, type in `use` then the URL of the exploit from `/usr/share/metasploit-framework/modules`. I am using another module as an example, but likely mine will not be the one used.   
+From the console, type in `use` then the path of the exploit from `/usr/share/metasploit-framework/modules`. I am using another module as an example, but likely mine will not be the one used.   
 ![image](https://github.com/user-attachments/assets/23bcf700-cff0-4be7-8b41-51b07473b946)  
 
 If everything worked properly, the text should have turned red. If this is so, type `options` to see the variables for the exploit to rearrange. 
