@@ -25,6 +25,7 @@ Once every desired option has been changed, the command `exploit` can be used. N
 
 The following commands can be used:
 |Command|Usage|
+|-|-|
 |session [session number]|Selects a session to be active|
 |getuid|Gets the username of the session|
 |shell|Allows the creation of the shell to be used|
