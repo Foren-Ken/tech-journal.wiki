@@ -28,6 +28,6 @@ Operating System Forensics I [FOR-230](https://github.com/Foren-Ken/tech-journal
 ## 2025 Fall:
 Operating System Forensics II [FOR-330](https://github.com/Foren-Ken/tech-journal/wiki/FOR%E2%80%90330-Operating-System-Forensics-II)    
 Malware Analysis & Incident Response [FOR-350](https://github.com/Foren-Ken/tech-journal/wiki/FOR%E2%80%90350-Malware-Analysis-&-Incident-Response)  
-Network Protocols  
+Network Protocols [NET-215](https://github.com/Foren-Ken/tech-journal/wiki/NET%E2%80%90215-Network-Protocols)  
 Information Assurance  
 Automation and Scripting  
