@@ -12,5 +12,6 @@ Now the repository should exist on the local device. It can be accessed by doing
 1. Choose the item which should be added. Then use the command `git add firstfile.ps1`. Use the command `git add .` to upload all files.
 2. use the following to set up the identity: `git config --global user.email "you@example.com"` and `git config --global user.name "Your Name"`
 3. Now, once everything is added (of which should be added), use the command `git commit -m "[Message explaining the commit]"`
+4. Now for the end, use the command `git push` to push all committed items. This may require verification
 
 
