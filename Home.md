@@ -30,4 +30,4 @@ Operating System Forensics II [FOR-330](https://github.com/Foren-Ken/tech-journa
 Malware Analysis & Incident Response [FOR-350](https://github.com/Foren-Ken/tech-journal/wiki/FOR%E2%80%90350-Malware-Analysis-&-Incident-Response)  
 Network Protocols [NET-215](https://github.com/Foren-Ken/tech-journal/wiki/NET%E2%80%90215-Network-Protocols)  
 Information Assurance  
-Automation and Scripting  
+Automation and Scripting  [SYS-320](https://github.com/Foren-Ken/tech-journal/wiki/Automation-and-Scripting-SYS%E2%80%90320)
