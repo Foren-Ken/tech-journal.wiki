@@ -10,7 +10,7 @@ This feature allows the user to see multiple crucial items:
 4. How many packets were sent per second (pps)
 5. How many bytes of data was sent in the packets
 
-###I/O Graphs
+### I/O Graphs
 This feature creates a graph with Packets/s as the Y variable and time at the X variable. It can help visualize traffic during the capture.
 
 ## Right Clicking
