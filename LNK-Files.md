@@ -26,7 +26,7 @@ LNK Files offer forensic researchers a great deal of valuable information:
 (Link Explorer)  
 [Guide to other Erik Zimmerman Tools](https://github.com/Foren-Ken/tech-journal/wiki/Eric-Zimmerman-Tools)
 
-This command uses the "LECmd.exe" to parse .LNK files. The common location of LNK files is `C:\Users\[User Name]\AppData\Roaming\Microsoft\Windwos\Recent\[location of lnk file]`.
+This command uses the "LECmd.exe" to parse .LNK files. The common location of LNK files is `C:\Users\[User Name]\AppData\Roaming\Microsoft\Windows\Recent\[location of lnk file]`.
 
 Examples:
 `LECmd.exe -f "C:\Users\User\AppData\Roaming\Microsoft\Windows\Recent\blast.exe.txt.lnk"` - Will provide the information within the blast.exe.txt.lnk file. 
