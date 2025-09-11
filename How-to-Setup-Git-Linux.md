@@ -11,6 +11,8 @@
 10. To confirm it all worked, try the command `ssh -T git@github.com`. GitHub will notify the user if everything worked properly.
 11. Install GitHub onto the local system, this is done with the command `apt-get install git`
 12. Clone the repository using the SSH link. This link is found in each repository under the "<> Code" symbol.
-13. With this, the repository should be installed locally. Now any changes to the directory will be updated to github after the following commands are done:
-a. `git add .` or a specific file if the entire repository shouldn't be upgraded. 
-b. `git push` to push the added files to the GitHub directory. 
+13. With this, the repository should be installed locally. Now any changes to the directory will be updated to github after the following commands are done:  
+a. Set up basic identification for your pushes. This is done with the command `git config --global user.email "email@email.email` and `git config --global user.name "username"`  
+b. `git add .` or a specific file if the entire repository shouldn't be upgraded.   
+c. `git commit -m "Message"` this is to prepare the message for the commit.  
+d. `git push` to push the added files to the GitHub directory.   
