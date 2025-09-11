@@ -6,4 +6,11 @@
 5. Use a passphrase for the sshkeygen, github does not allow empty passphrases for the sshkeygen.
 6. Check if the SSH agent is running with the following command `eval "$(ssh-agent -s)"`
 7. Add SSH private key to the ssh-agent with the following command `ssh-add /root/.ssh/[your ssh key]` you may need to type in your ssh key password.
-8. 
+8. Access the following area in GitHub: Settings -> SSH and GPG keys -> New SSH Key.
+9. Copy the content of /root/.ssh/[your ssh key].pub (including the E-Mail and the "ssh-ed25519" part and create the key
+10. To confirm it all worked, try the command `ssh -T git@github.com`. GitHub will notify the user if everything worked properly.
+11. Install GitHub onto the local system, this is done with the command `apt-get install git`
+12. Clone the repository using the SSH link. This link is found in each repository under the "<> Code" symbol.
+13. With this, the repository should be installed locally. Now any changes to the directory will be updated to github after the following commands are done:
+a. `git add .` or a specific file if the entire repository shouldn't be upgraded. 
+b. `git push` to push the added files to the GitHub directory. 
