@@ -1,0 +1,13 @@
+# What is it?
+This is a method of creating backups of files in the system. This is done through the Volume Shadow Copy Service (VSS).  
+This is located in the "C:\System Volume Information". 
+
+# How is it used?
+Allows for previous versions of files to be seen. Shadow copies can show how a file was altered/modified.  
+This can also be used to see old registry keys, making it possible to see how keys were changed.  
+The volume shadow copy is a differential copy, making it only save files which are new, modified, deleted, or encrypted. 
+
+# Where to / how to find it:
+Utilizing FTK Imager, it is possible to access this by viewing "C:\System Volume Information"  
+in the Registry, the key "SYSTEM\CurrentControlSet\Contreol\BackupRestore  
+
